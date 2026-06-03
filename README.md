@@ -2,8 +2,8 @@
 
 > AI-assisted expense pre-reviewer that ingests receipts, retrieves relevant policy clauses via RAG, and produces cited verdicts (compliant / flagged / rejected / ambiguous) for human reviewers to act on.
 
-**Live URL:** `https://<your-app>.streamlit.app`  
-**GitHub:** `https://github.com/<you>/northwind-expense-review`
+**Live URL:** `https://northwind-expense-review-ivgq5zcfmaztc824ab9t4y.streamlit.app/  
+**GitHub:** `https://github.com/Nachiketh1717/northwind-expense-review`
 
 ---
 
